@@ -1,0 +1,14 @@
+C:\Users\roman\source\repos\kpz_lab03\task6\bin\Debug\net8.0\task6.exe
+C:\Users\roman\source\repos\kpz_lab03\task6\bin\Debug\net8.0\task6.deps.json
+C:\Users\roman\source\repos\kpz_lab03\task6\bin\Debug\net8.0\task6.runtimeconfig.json
+C:\Users\roman\source\repos\kpz_lab03\task6\bin\Debug\net8.0\task6.dll
+C:\Users\roman\source\repos\kpz_lab03\task6\bin\Debug\net8.0\task6.pdb
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.AssemblyInfoInputs.cache
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.AssemblyInfo.cs
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.csproj.CoreCompileInputs.cache
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.dll
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\refint\task6.dll
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.pdb
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\task6.genruntimeconfig.cache
+C:\Users\roman\source\repos\kpz_lab03\task6\obj\Debug\net8.0\ref\task6.dll
